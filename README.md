@@ -236,7 +236,7 @@ Chip design: from a written spec, Ada designed a **64-bit RV64GC out-of-order RI
 - <img src="https://github.com/sergiudanstan.png?size=40" width="22" valign="middle">&nbsp; [openscad-mcp](https://github.com/sergiudanstan/openscad-mcp) - OpenSCAD MCP server for generating, previewing, and exporting code-based 3D solids.
 - <img src="https://github.com/ratchet-design.png?size=40" width="22" valign="middle">&nbsp; [ratchet](https://github.com/ratchet-design/ratchet) - Free, open-source local MCP server that runs a CalculiX FEA check on a single STEP part and returns safety factor, stress pictures and a report.
 - <img src="https://github.com/tanishqbhattad.png?size=40" width="22" valign="middle">&nbsp; [rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp) - Rhino 8 MCP server with 100+ modeling tools and geometry validation.
-- <img src="https://github.com/1promptriot.png?size=40" width="22" valign="middle">&nbsp; [sim4](https://github.com/1promptriot/sim4agent) - Hosted MCP server that runs finite-element stress checks on STEP parts and returns safety factor, displacement and a 3D result page (account needed, free monthly credits, beta).
+- <img src="https://github.com/simriot.png?size=40" width="22" valign="middle">&nbsp; [sim4](https://github.com/simriot/sim4agent) - Hosted MCP server that runs finite-element stress checks on STEP parts and returns safety factor, displacement and a 3D result page (account needed, free monthly credits, beta).
 - <img src="https://github.com/soheil-mp.png?size=40" width="22" valign="middle">&nbsp; [solidworks-mcp](https://github.com/soheil-mp/solidworks-mcp) - C# (.NET) MCP server controlling live SolidWorks instances via COM API for parts, assemblies, and drawings.
 
 ### Open-Source Agents & Generative CAD
